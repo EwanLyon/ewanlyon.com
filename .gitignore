@@ -1,6 +1,6 @@
 # build output
 dist/
-.vercel/
+.cloudflare/
 # generated types
 .astro/
 
@@ -23,3 +23,5 @@ pnpm-debug.log*
 
 # Blog drafts
 src/content/blog/drafts/
+
+worker-configuration.d.ts
